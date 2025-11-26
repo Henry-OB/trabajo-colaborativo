@@ -1,2 +1,2 @@
 # trabajo-colaborativo
-Repositorio Prueba
+Repositorio Prueba colaborativo
